@@ -1,0 +1,1782 @@
+[
+  {
+    "Brand": "Dell",
+    "Model": "Vostro 3400",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Vostro 3401",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Vostro 3405",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Vostro 3420",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Vostro 3425",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Vostro 3500",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Vostro 3510",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Vostro 3511",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Vostro 3515",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Vostro 3520",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Vostro 3521",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Vostro 3525",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Vostro 3530",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Vostro 3535",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 14 5402",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 14 5406",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 14 5410",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 14 5415",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 14 5420",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 14 5425",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 14 5430",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 14 5435",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 14 5440",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 14 7420",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 14 7430",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 15 3501",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 15 3505",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 15 3511",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 15 3520",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 15 3521",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 15 3525",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 15 3530",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 15 3535",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 15 5510",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 15 5515",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 15 5518",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Inspiron 15 5520",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Latitude 3320",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Latitude 3330",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Latitude 3340",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Latitude 3410",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Latitude 3420",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Latitude 3510",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Latitude 3520",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Latitude 5410",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Latitude 5420",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Latitude 5430",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Latitude 7410",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Latitude 7420",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Latitude 7430",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "XPS 13 9305",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "XPS 13 9310",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "XPS 13 9315",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "XPS 13 9320 Plus",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "XPS 13 9340",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "XPS 15 9510",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "XPS 15 9520",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "XPS 15 9530",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "XPS 17 9710",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "G15 5510",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "G15 5511",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "G15 5515",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "G15 5520",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "G15 5521",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "G15 5525",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "G15 5530",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "G15 5535",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Alienware m15 R6",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Alienware m15 R7",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Alienware m15 x14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Dell",
+    "Model": "Alienware m15 x15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "IdeaPad Slim 1",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "IdeaPad Slim 1i",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "IdeaPad Slim 3",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "IdeaPad Slim 3i",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "IdeaPad Slim 5",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "IdeaPad Slim 5i",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "IdeaPad 1 14/15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "IdeaPad 3 14/15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "IdeaPad Gaming 3",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "IdeaPad Gaming 3i",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "LOQ 15IRH8",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "LOQ 15APH8",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "LOQ 15IRX9",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "LOQ 15ARP9",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "LOQ 15AHP10",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "ThinkPad E14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "ThinkPad E15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "ThinkPad E16 G1",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "ThinkPad L13",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "ThinkPad L14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "ThinkPad L15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "ThinkPad T14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "ThinkPad T14s",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "ThinkPad T15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "ThinkPad T16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "X1 Carbon",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "X1 Nano",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "X1 Yoga",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "Legion 5",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "Legion 5i",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "Legion 5 Pro",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "Legion 5i Pro",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "Legion 7",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "Legion 7i",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "Legion Slim 5",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "Legion Slim 7",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "Legion Go",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "V14 G2",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "V14 G3",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "V14 G4",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "V15 G2",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "V15 G3",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "V15 G4",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "Yoga 6",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "Yoga 7",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "Yoga 7i",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "Yoga 9i",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "Yoga Slim 6",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "Yoga Slim 7i Carbon",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Lenovo",
+    "Model": "Yoga Book 9i",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Victus 15-fa",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Victus 15-fb",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Victus 16-d",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Victus 16-e",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Victus 16-r",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Victus 16-s",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Pavilion 14-dv",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Pavilion 15-eg",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Pavilion 15-eh",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Pavilion 15-dk",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Pavilion Plus 14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Pavilion x360 14-ek",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Pavilion x360 14-dy",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Laptop 14-dq",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Laptop 14-fq",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Laptop 14-ep",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Laptop 15-dw",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Laptop 15-dy",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Laptop 15-ef",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Laptop 15-fd",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Laptop 15-fc",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "ProBook 440 G8",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "ProBook 440 G9",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "ProBook 440 G10",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "ProBook 440 G11",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "ProBook 445 G8-G11",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "ProBook 450 G8-G10",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "ProBook 455 G9",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "EliteBook 830",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "EliteBook 840",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "EliteBook 850",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "EliteBook 1040 G9",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "EliteBook 1040 G10",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "EliteBook x360 1030 G8",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Omen 15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Omen 16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Omen 17",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Omen Transcend 14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Omen Transcend 16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Envy 13",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Envy 15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Envy 16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Envy x360",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Aspire 3 A314",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Aspire 3 A315",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Aspire 5 A514",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Aspire 5 A515",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Aspire 7 A715",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Aspire Lite 14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Aspire Lite 15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Aspire Lite 16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Nitro 5 AN515-45",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Nitro 5 AN515-55",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Nitro 5 AN515-57",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Nitro 5 AN515-58",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Nitro V 15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Nitro V 16S",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Nitro 16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Nitro 17",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Predator Helios 300",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Predator Helios Neo 14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Predator Helios Neo 16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Predator Helios 16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Predator Helios 18",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Predator Triton 300",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Predator Triton 500 SE",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Swift 3",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Swift 5",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Swift Go 14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Swift Go 16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Swift X 14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Acer",
+    "Model": "Swift Edge 16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "Vivobook 14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "Vivobook 15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "Vivobook 16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "Vivobook S 14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "Vivobook S 16 OLED",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "Vivobook Go 14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "Vivobook Go 15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "Vivobook Pro 14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "Vivobook Pro 15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "Vivobook Pro 16 OLED",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "Zenbook 13",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "Zenbook 14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "Zenbook 14X",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "Zenbook 15 OLED",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "Zenbook Pro 14 Duo",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "Zenbook Pro 16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "TUF Gaming F15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "TUF Gaming F17",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "TUF Gaming A15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "TUF Gaming A17",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "ROG Zephyrus G14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "ROG Zephyrus G16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "ROG Zephyrus M16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "ROG Strix G15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "ROG Strix G16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "ROG Strix G17",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "ROG Strix Scar 16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "ROG Strix Scar 18",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "ExpertBook B1",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "ExpertBook B2",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "ExpertBook B3",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "ExpertBook B5",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "ExpertBook B7",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Asus",
+    "Model": "ExpertBook B9",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Apple",
+    "Model": "MacBook Air M1",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Apple",
+    "Model": "MacBook Air M2 13",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Apple",
+    "Model": "MacBook Air M2 15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Apple",
+    "Model": "MacBook Air M3 13",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Apple",
+    "Model": "MacBook Air M3 15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Apple",
+    "Model": "MacBook Pro 13",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Apple",
+    "Model": "MacBook Pro 14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Apple",
+    "Model": "MacBook Pro 16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Modern 14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Modern 15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Prestige 14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Prestige 16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Summit E13",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Summit E14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Summit E16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "GF63 Thin",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Katana GF66",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Katana GF76",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Katana 15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Katana 17",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Cyborg 15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Pulse 15",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Pulse 17",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Vector GP68",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Vector GP78",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Raider GE68",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Raider GE78",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Stealth 14",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Stealth 16",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "MSI",
+    "Model": "Titan GT77",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Ripple",
+    "Model": "Pandora",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Ripple",
+    "Model": "Artifact",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Ripple",
+    "Model": "Artifact Pro",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Ripple",
+    "Model": "Genos",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Ripple",
+    "Model": "Genos Pro",
+    "Category": "Laptop"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank L130",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank L3110",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank L3150",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank L3210",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank L3211",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank L3250",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank L3251",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank L3256",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank L3550",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank L805",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank L8050",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank L1800",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank L8180",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank L18050",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank M100",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank M105",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank M200",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank M205",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank M2140",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "EcoTank M3170",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "LQ-310",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "LX-310",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "LQ-590II",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Epson",
+    "Model": "PLQ-30",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "Pixma G1010",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "Pixma G2010",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "Pixma G2020",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "Pixma G3010",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "Pixma G3012",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "Pixma G3020",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "Pixma G3060",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "Pixma G3730",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "Pixma G4770",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "LBP2900",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "LBP2900B",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "LBP3300",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "LBP6030",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "LBP6030w",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "imageCLASS MF3010",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "imageCLASS MF232w",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "imageCLASS MF241d",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "imageCLASS MF244dw",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "imageCLASS MF264dw",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Canon",
+    "Model": "imageCLASS MF271dn",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "DCP-T220",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "DCP-T420W",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "DCP-T426W",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "DCP-T520W",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "DCP-T720DW",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "DCP-T820DW",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "DCP-T920DW",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "HL-L2320D",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "HL-L2321D",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "HL-L2350DW",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "HL-L2365DW",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "HL-L2370DN",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "HL-B2100D",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "DCP-L2520D",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "DCP-L2531DW",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "DCP-L2540DW",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "DCP-B7500D",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "DCP-B7535DW",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Brother",
+    "Model": "DCP-B7640DW",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "LaserJet 107a",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "LaserJet 107w",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "LaserJet M12a",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "LaserJet M12w",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "LaserJet M15a",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "LaserJet M15w",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "LaserJet M110w",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "LaserJet M111w",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "LaserJet Pro MFP M126a",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "LaserJet Pro MFP M126nw",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "LaserJet Pro MFP M130a",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "LaserJet Pro MFP M130nw",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "LaserJet Pro MFP M227sdn",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "LaserJet Pro MFP M428fdn",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Smart Tank 500",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Smart Tank 515",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Smart Tank 516",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Smart Tank 520",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Smart Tank 530",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Smart Tank 580",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Smart Tank 585",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Smart Tank 615",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Smart Tank 720",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "HP",
+    "Model": "Smart Tank 750",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Pantum",
+    "Model": "P2200",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Pantum",
+    "Model": "P2500W",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Pantum",
+    "Model": "P3010DW",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Pantum",
+    "Model": "M6500",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Pantum",
+    "Model": "M6550NW",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Pantum",
+    "Model": "M6702DW",
+    "Category": "Printer"
+  },
+  {
+    "Brand": "Pantum",
+    "Model": "M7102DW",
+    "Category": "Printer"
+  }
+]
